@@ -1,6 +1,10 @@
 -- Adds additional commands beyond the default TypeScript LSP.
+-- Disabled: it drives the old tsserver.js protocol, and TypeScript 7 ships no
+-- tsserver.js. TypeScript is served by the native TS 7 language server
+-- configured in lsp.lua instead.
 return {
 	"pmizio/typescript-tools.nvim",
+	enabled = false,
 	dependencies = { "nvim-lua/plenary.nvim", "neovim/nvim-lspconfig" },
 	opts = {
 		on_attach = require("maxh.utils.lsp_on_attach").lsp_on_attach,
