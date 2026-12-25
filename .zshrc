@@ -91,8 +91,6 @@ eval "$(mise activate zsh)"
 export PATH="$HOME/.ghcup/bin:$PATH"
 
 
-# Added by Antigravity CLI installer
-export PATH="$HOME/.local/bin:$PATH"
 export LOOP_BACKEND="$HOME/loop/backend"
 
 # Claude Code without local transcripts, prompt history, or auto memory
