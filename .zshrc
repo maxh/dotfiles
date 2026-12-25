@@ -90,4 +90,10 @@ alias gp=/opt/homebrew/Cellar/git-spice/0.10.0/bin/gs
 eval "$(mise activate zsh)"
 export PATH="$HOME/.ghcup/bin:$PATH"
 
-export LOOP_BACKEND=/Users/max/loop/backend
+
+# Added by Antigravity CLI installer
+export PATH="$HOME/.local/bin:$PATH"
+export LOOP_BACKEND="$HOME/loop/backend"
+
+# Claude Code without local transcripts, prompt history, or auto memory
+alias claude-private='CLAUDE_CODE_SKIP_PROMPT_HISTORY=1 CLAUDE_CODE_DISABLE_AUTO_MEMORY=1 claude'
